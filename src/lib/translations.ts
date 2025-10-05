@@ -9,7 +9,7 @@ export const translations = {
       cta: "Hubungi Kami",
     },
     hero: {
-      title: "Buat Website Impianmu Bersama Kami",
+      title: "Buat Usaha Anda Berkembang Bersama Kami",
       subtitle:
         "Kami membantu bisnis Anda tampil profesional dengan website modern dan strategi digital marketing yang efektif.",
     },

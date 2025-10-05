@@ -14,19 +14,31 @@ export default function Footer({ t }: { t: any }) {
             </p>
             <div className="flex space-x-4">
               <a
-                href="#"
+                onClick={() =>
+                  window.open("https://www.facebook.com/techgrow.idn", "_blank")
+                }
                 className="text-gray-400 hover:text-white transition-colors"
               >
                 <Facebook className="h-6 w-6" />
               </a>
               <a
-                href="#"
+                onClick={() =>
+                  window.open(
+                    "https://www.instagram.com/techgrow.idn",
+                    "_blank"
+                  )
+                }
                 className="text-gray-400 hover:text-white transition-colors"
               >
                 <Instagram className="h-6 w-6" />
               </a>
               <a
-                href="#"
+                onClick={() =>
+                  window.open(
+                    "https://www.linkedin.com/company/techgrow.idn",
+                    "_blank"
+                  )
+                }
                 className="text-gray-400 hover:text-white transition-colors"
               >
                 <Linkedin className="h-6 w-6" />

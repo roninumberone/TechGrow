@@ -75,9 +75,12 @@ export default function Hero({ t }: { t: any }) {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
+                onClick={() =>
+                  window.open("https://wa.me/6285161939088", "_blank")
+                }
                 className="bg-white text-gray-900 px-8 py-4 rounded-full hover:shadow-xl transition-all duration-300 flex items-center justify-center font-semibold shadow-lg group"
               >
-                Konsultasi
+                Konsultasi Gratis
                 <MessageCircle className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </motion.button>
             </motion.div>
